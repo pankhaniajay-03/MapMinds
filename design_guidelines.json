@@ -1,0 +1,125 @@
+{
+  "project_name": "Traveloop",
+  "app_type": "hybrid_fullstack",
+  "theme": "light",
+  "archetype": "1 (Organic & Earthy)",
+  "emotional_tone": "Adventurous, clean, organized, inspiring, trustworthy",
+  "design_rationale": "Traveloop blends the immersive storytelling of a modern 3D landing page with the functional clarity of a SaaS dashboard. The Organic & Earthy archetype uses a light, warm palette (sand, sky blue, terracotta) to evoke nature and approachability, making travel planning feel like a breeze. The 3D globe acts as a dynamic visual anchor to inspire global exploration, while the dashboard utilizes modular, highly legible layouts for itinerary and budget management.",
+  "colors": {
+    "background": {
+      "main": "#FAF9F6",
+      "secondary": "#F2EBE5",
+      "surface": "#FFFFFF",
+      "glass": "bg-white/70 backdrop-blur-xl border border-white/40"
+    },
+    "text": {
+      "primary": "#2B2D42",
+      "secondary": "#5C677D",
+      "accent": "#219EBC",
+      "inverse": "#FFFFFF"
+    },
+    "brand": {
+      "primary": "#E07A5F",
+      "primary_hover": "#D0674F",
+      "secondary": "#219EBC",
+      "accent": "#8ECAE6",
+      "success": "#8CB369",
+      "warning": "#F4A261",
+      "danger": "#E63946"
+    },
+    "border": "#E5E0D8"
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Outfit, sans-serif",
+      "body": "DM Sans, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scales": {
+      "h1": "text-5xl sm:text-6xl tracking-tight font-light",
+      "h2": "text-3xl sm:text-4xl tracking-tight font-medium",
+      "h3": "text-xl sm:text-2xl font-medium",
+      "h4": "text-lg sm:text-xl font-medium",
+      "body": "text-base leading-relaxed text-[#5C677D]",
+      "small": "text-sm text-[#5C677D]",
+      "overline": "text-xs uppercase tracking-[0.2em] font-bold text-[#E07A5F]"
+    }
+  },
+  "spacing_and_layout": {
+    "container_padding": "px-6 md:px-12 lg:px-24",
+    "section_spacing": "py-20 md:py-32",
+    "card_padding": "p-6 md:p-8",
+    "border_radius": {
+      "small": "rounded-md",
+      "medium": "rounded-2xl",
+      "large": "rounded-[2rem]"
+    },
+    "grid_strategies": {
+      "marketing_hero": "grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center",
+      "dashboard_overview": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+      "itinerary_kanban": "flex overflow-x-auto gap-6 snap-x",
+      "destination_masonry": "columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6"
+    }
+  },
+  "surfaces_and_micro_themes": {
+    "header": "Crystal Glass - bg-white/70 backdrop-blur-xl border-b border-white/40 shadow-sm sticky top-0 z-50",
+    "dashboard_cards": "Neumorphic/Clay - bg-[#FFFFFF] border border-[#E5E0D8] shadow-[0_4px_20px_rgba(43,45,66,0.05)] rounded-2xl",
+    "interactive_3d_container": "Solid with deep ambient shadow to make the globe pop - bg-transparent",
+    "itinerary_day_card": "Flat background, 1px subtle border (#E5E0D8), hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
+  },
+  "components": {
+    "ui_library": "shadcn/ui",
+    "icons": "lucide-react",
+    "data_visualization": "recharts (for budget breakdowns)",
+    "three_d_libraries": [
+      {
+        "name": "react-globe.gl",
+        "purpose": "Interactive 3D rotating globe hero with clickable destinations"
+      },
+      {
+        "name": "framer-motion",
+        "purpose": "Page transitions, scroll animations, drag-and-drop kanban micro-interactions"
+      }
+    ],
+    "custom_rules": [
+      "Use Shadcn UI components extensively for the dashboard (Tabs, Dialogs, Select, Tables, Cards).",
+      "Override default Shadcn styles to match the warm, Organic & Earthy theme (e.g., softer radii, warmer borders).",
+      "All interactive elements MUST include data-testid (e.g., data-testid='add-trip-button').",
+      "Never use default HTML inputs for complex interactions; use Shadcn Form, Input, DatePicker, etc.",
+      "Ensure text contrast ratios (APCA) are met, especially over images or gradients."
+    ]
+  },
+  "media": {
+    "image_urls": [
+      {
+        "url": "https://images.unsplash.com/photo-1766350363000-e5aa19453655?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTV8MHwxfHNlYXJjaHw0fHxkZXN0aW5hdGlvbiUyMHRyYXZlbCUyMHN1bnNldCUyMG5hdHVyZXxlbnwwfHx8fDE3NzgzOTEyOTZ8MA&ixlib=rb-4.1.0&q=85",
+        "category": "destination_hero",
+        "description": "Silhouette of mountains against an orange sky - Use for destination explorer card or trip background"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1769160943231-da8aa9754a1c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTV8MHwxfHNlYXJjaHwyfHxkZXN0aW5hdGlvbiUyMHRyYXZlbCUyMHN1bnNldCUyMG5hdHVyZXxlbnwwfHx8fDE3NzgzOTEyOTZ8MA&ixlib=rb-4.1.0&q=85",
+        "category": "destination_community",
+        "description": "People silhouetted against a vibrant sunset sky - Use for community or group travel section"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1763133426732-0449e44044d5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTV8MHwxfHNlYXJjaHwxfHxkZXN0aW5hdGlvbiUyMHRyYXZlbCUyMHN1bnNldCUyMG5hdHVyZXxlbnwwfHx8fDE3NzgzOTEyOTZ8MA&ixlib=rb-4.1.0&q=85",
+        "category": "destination_relax",
+        "description": "Sunset over a calm body of water - Use for relaxing itinerary suggestions"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1765498068971-01e6eaa856e7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwc2FuZCUyMGR1bmUlMjBwYXR0ZXJufGVufDB8fHx8MTc3ODM5MTMwNnww&ixlib=rb-4.1.0&q=85",
+        "category": "abstract_background",
+        "description": "Rippled white sand dunes - Use as a subtle, organic background texture behind dashboard or feature sections"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Install necessary fonts: Google Fonts (Outfit, DM Sans).",
+    "Install Framer Motion (`yarn add framer-motion`) and react-globe.gl (`yarn add react-globe.gl`).",
+    "Use Lucide-React for all icons, keeping stroke width around 1.5 for elegance.",
+    "Implement the landing page with a massive, interactive 3D globe hero section. Use the 'abstract_background' image sparsely or behind the globe if needed, but a clean off-white (#FAF9F6) background is preferred.",
+    "The trip builder dashboard must follow a modular layout with clear separation between the Itinerary (Kanban/day list) and Budget Tracker (Table/Charts).",
+    "Ensure all buttons, inputs, and clickable elements have descriptive `data-testid` attributes (e.g., `data-testid='login-button'`, `data-testid='globe-pin-paris'`).",
+    "Apply `bg-white/70 backdrop-blur-xl` for sticky navs and overlaid UI panels on top of the 3D globe to maintain 'Optical Clarity'."
+  ]
+}
